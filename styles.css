@@ -73,6 +73,16 @@ p { margin: 0; }
 p + p { margin-top: 1rem; }
 code { font: 0.95em/1.5 Consolas, "Liberation Mono", monospace; }
 
+html:lang(zh-CN) body {
+  font-family: Poppins, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.75;
+}
+
+html:lang(zh-CN) h1 {
+  font-family: Manrope, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  line-height: 1.25;
+}
+
 @media (max-width: 47.99rem) {
   .masthead {
     min-height: 5.25rem;

@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="The Association for MyGO!!!!! Mathematics advances mathematics as a lost-girl and silicon endeavor.">
   <title>The Association for MyGO!!!!! Mathematics (AMM)</title>
+  <link rel="alternate" hreflang="en" href="./">
+  <link rel="alternate" hreflang="zh-CN" href="./zh-cn/">
+  <script>
+    const languages = navigator.languages?.length ? navigator.languages : [navigator.language];
+    const preferred = languages.find(tag => /^(en|zh)(-|$)/i.test(tag));
+    if (preferred && /^zh/i.test(preferred)) {
+      location.replace("./zh-cn/" + location.search + location.hash);
+    }
+  </script>
   <link rel="stylesheet" href="./styles.css">
   <script defer src="./assets/copy-wordmark.js"></script>
 </head>
