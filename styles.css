@@ -1,0 +1,90 @@
+@font-face {
+  font-family: Manrope;
+  src: url("./assets/fonts/manrope-latin-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Poppins;
+  src: url("./assets/fonts/poppins-latin-400.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font: 400 1rem/1.5 Poppins, Arial, sans-serif;
+}
+
+.masthead {
+  min-height: calc(3.5625rem + 1.6vw);
+  padding-inline: 3%;
+  display: flex;
+  align-items: center;
+}
+
+.masthead img {
+  display: block;
+  width: clamp(12.5rem, calc(10rem + 4.5vw), 18rem);
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  --gap: 11px;
+  --row: min(2.021vw, 64.5px);
+  width: min(94%, 3000px);
+  margin-inline: auto;
+  padding-block: calc(2 * (var(--row) + var(--gap))) clamp(5rem, 9vw, 12rem);
+  display: grid;
+  grid-template-columns: repeat(24, minmax(0, 1fr));
+  grid-template-rows: minmax(calc(5 * var(--row) + 4 * var(--gap)), auto) auto;
+  gap: var(--gap);
+}
+
+h1 {
+  margin: 0;
+  grid-column: 4 / span 20;
+  align-self: center;
+  font: 500 min(calc(1rem + 2.16vw), 5.05rem)/1.114 Manrope, Arial, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+h1 span { white-space: nowrap; }
+
+.wordmark {
+  width: auto;
+  height: 1.15em;
+  vertical-align: -0.28em;
+}
+
+.statement {
+  grid-column: 4 / span 14;
+}
+
+p { margin: 0; }
+p + p { margin-top: 1rem; }
+code { font: 0.95em/1.5 Consolas, "Liberation Mono", monospace; }
+
+@media (max-width: 47.99rem) {
+  .masthead {
+    min-height: 5.25rem;
+    padding-inline: 6%;
+  }
+
+  main {
+    display: block;
+    width: 88%;
+    padding-block: 4.75rem 5rem;
+  }
+
+  h1 { font-size: clamp(2.125rem, calc(1.875rem + 1.2vw), 2.45rem); }
+  .statement { margin-top: 3.25rem; }
+}
