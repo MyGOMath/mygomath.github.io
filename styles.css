@@ -28,13 +28,42 @@ body {
   padding-inline: 3%;
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
 }
 
 .masthead img {
   display: block;
   width: clamp(12.5rem, calc(10rem + 4.5vw), 18rem);
   max-width: 100%;
+  min-width: 0;
   height: auto;
+}
+
+.language-switch {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 0.4em;
+  color: #666;
+  font: 400 0.8125rem/1.4 Poppins, "PingFang SC", "Microsoft YaHei", sans-serif;
+  white-space: nowrap;
+}
+
+.language-switch a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  color: inherit;
+  text-decoration: none;
+}
+
+.language-switch a[aria-current],
+.language-switch a:hover,
+.language-switch a:focus-visible {
+  color: #111;
+  text-decoration: underline;
+  text-underline-offset: 0.23em;
 }
 
 main {
